@@ -56,6 +56,7 @@ width: 60px;
 
 
 /*直角三角形*/
+
 ![image](https://user-images.githubusercontent.com/13990337/45196142-6934c900-b28d-11e8-84ab-0877bcc49595.png)
 
 .a-triangle {
@@ -84,6 +85,9 @@ width: 60px;
 }
 
 /*等边三角形*/
+
+![image](https://user-images.githubusercontent.com/13990337/45196225-d0527d80-b28d-11e8-9a5d-2a4b6262dc29.png)
+
 .b-triangle {
     position: relative;
     border: 1px solid pink;
